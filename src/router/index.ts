@@ -3,6 +3,8 @@ import HomeView from '../views/HomeView.vue'
 import PrivacyPolicyView from '../views/PrivacyPolicyView.vue'
 import LegalNoticeView from '../views/LegalNoticeView.vue'
 import ToolsView from '../views/ToolsView.vue'
+import TermsView from '../views/TermsView.vue'
+import DataDeletionView from '../views/DataDeletionView.vue'
 
 import 'vue-router'
 
@@ -145,6 +147,32 @@ const router = createRouter({
         ogTitle: 'Aviso Legal | Bakano Ecuador',
         ogDescription: 'Aviso legal de Bakano Ecuador.',
         ogUrl: 'https://bakano.ec/aviso-legal',
+      } satisfies RouteMeta,
+    },
+    {
+      path: '/condiciones-servicio',
+      name: 'terms',
+      component: TermsView,
+      meta: {
+        title: 'Condiciones del servicio | Bakano Metrics',
+        description: 'Condiciones de uso de Bakano Metrics y su Modo CRM con WhatsApp.',
+        canonical: 'https://bakano.ec/condiciones-servicio',
+        ogTitle: 'Condiciones del servicio | Bakano Metrics',
+        ogDescription: 'Condiciones de uso de Bakano Metrics y su Modo CRM.',
+        ogUrl: 'https://bakano.ec/condiciones-servicio',
+      } satisfies RouteMeta,
+    },
+    {
+      path: '/eliminacion-datos',
+      name: 'data-deletion',
+      component: DataDeletionView,
+      meta: {
+        title: 'Cómo eliminar tus datos | Bakano',
+        description: 'Instrucciones para pedir el borrado de tus datos en Bakano Metrics, incluidos los de Facebook y WhatsApp.',
+        canonical: 'https://bakano.ec/eliminacion-datos',
+        ogTitle: 'Cómo eliminar tus datos | Bakano',
+        ogDescription: 'Instrucciones para eliminar tus datos de Bakano Metrics.',
+        ogUrl: 'https://bakano.ec/eliminacion-datos',
       } satisfies RouteMeta,
     },
   ],

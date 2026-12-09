@@ -38,4 +38,20 @@
     <priority>0.3</priority>
   </url>
 
+  <!-- Condiciones del servicio -->
+  <url>
+    <loc>https://bakano.ec/condiciones-servicio</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+
+  <!-- Eliminación de datos -->
+  <url>
+    <loc>https://bakano.ec/eliminacion-datos</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+
 </urlset>
