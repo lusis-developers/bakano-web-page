@@ -11,7 +11,7 @@ import puppeteer from 'puppeteer'
 import { mkdir, writeFile } from 'node:fs/promises'
 import { join } from 'node:path'
 
-const ROUTES = ['/', '/herramientas', '/politicas-privacidad', '/aviso-legal']
+const ROUTES = ['/', '/herramientas', '/politicas-privacidad', '/aviso-legal', '/condiciones-servicio', '/eliminacion-datos']
 const PORT = 4173
 const DIST = join(process.cwd(), 'dist')
 
